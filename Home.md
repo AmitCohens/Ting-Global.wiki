@@ -14,9 +14,9 @@
 2)	Educating the next generations and making them fellow contributes in the mission of protecting our plant.
 
 ***
-## link to apk file
+## Link to apk file:
 https://amitco.mysoft.jce.ac.il/Ting-Global/Ting_Global.apk
-
+***
 
 ## About the project:
 The association is interested in making an app, that will play as a platform for different communities to participate in the 18 days challenge.
