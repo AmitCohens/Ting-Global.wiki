@@ -14,6 +14,8 @@
 2)	Educating the next generations and making them fellow contributes in the mission of protecting our plant.
 
 ***
+## link to apk file
+https://amitco.mysoft.jce.ac.il/Ting-Global/Ting_Global.apk
 
 
 ## About the project:
